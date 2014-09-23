@@ -22,5 +22,7 @@ Attendance: 27
 - Next meeting: 
   - Tuesday 30 12.45 courtyard room 
   - preliminary agenda: lightning talks and possibly a discussion about virtualenv or equivalent tool ?
+  - setting up an anaconda environment on your laptop or Unix home directory
+  - Introduction to Scientific Python stack with example notebook
 
 
