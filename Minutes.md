@@ -19,5 +19,6 @@ Attendance: 27
     - testing with unitest, nosetests, pyham crest, pytest
     - object-oriented approach vs functional
 
+- Next meeting: Tuesday 30 12.45 courtyard room
 
 
