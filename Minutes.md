@@ -7,7 +7,7 @@ Attendance: 27
 - Round table
 - Introductory talk by Thomas Cokelaer about Python language. 
 - Introductory talk by Peter Clarke on IPython notebook interface with javascript and webGL
-- Information about various scientific and visualisation packages provided (e.g., pandas, matplotlib, jupyter, biojs, biokit, ...)
+- Information about various scientific and visualisation packages provided (e.g., pandas, matplotlib, jupyter, biojs, biokit, ...) 
 
 - Lighting talks
     - Alan https://github.com/pynxton/lightning-talks/blob/master/Alan_LT.pdf
