@@ -20,7 +20,7 @@ Attendance: 27
     - object-oriented approach vs functional
 
 - Next meeting: 
-  -Tuesday 30 12.45 courtyard room 
+  - Tuesday 30 12.45 courtyard room 
   - preliminary agenda: lightning talks and possibly a discussion about virtualenv or equivalent tool ?
 
 
