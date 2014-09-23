@@ -1,6 +1,7 @@
 Welcome to the minutes wiki!
 
-See minutes here 
+See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page.
+
 
 meeting room booking
 ---------------------
