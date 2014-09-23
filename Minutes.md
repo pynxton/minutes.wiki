@@ -4,8 +4,11 @@ Where: EBI south building, courtyard room.
 When: 12.45
 Attendance: 27
 
-- Introductory talks by Thomas Cokelaer about Python language. 
-- Introductory talks by Peter Clarke on IPython notebook interface with javascript and webGL
+- Round table
+- Introductory talk by Thomas Cokelaer about Python language. 
+- Introductory talk by Peter Clarke on IPython notebook interface with javascript and webGL
+- Information about various scientific and visualisation packages provided (e.g., pandas, matplotlib, jupyter, biojs, biokit, ...)
+
 - Lighting talks
     - Alan https://github.com/pynxton/lightning-talks/blob/master/Alan_LT.pdf
     - Irina https://github.com/pynxton/lightning-talks/blob/master/irina-python-users-presentation.pdf about SERAPIS, Celery and REST APIs in Python
