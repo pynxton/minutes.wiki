@@ -1,5 +1,3 @@
-## minutes
-
 See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page.
 
 ## meeting room booking
