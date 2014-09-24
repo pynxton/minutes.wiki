@@ -1,6 +1,3 @@
-Next meeting
-================
-
 **When:**  Tuesday 30th 2014
 
 **Where:** Courtyard room
