@@ -1,8 +1,7 @@
-See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page.
+See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list of minutes
+- [23/9] (https://github.com/pynxton/minutes/wiki/Minutes
 
-## meeting room booking
-
-
-12.30 to 14.00
-- 23/9,  30/9, 7/10, 14/10, 21/10,    - Courtyard
-- 28/10  - GARDEN ROOM 
+## Future meetings
+- Currently, meetings are held at 12.45 to 13.45-14.00
+- Those dates are booked: 23/9,  30/9, 7/10, 14/10, 21/10,    - Courtyard
+- And this one 28/10  in the GARDEN ROOM 
