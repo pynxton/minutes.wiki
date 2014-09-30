@@ -14,7 +14,7 @@ Attendance: 14
 - General discussions took place around the lighting talks: (pandas, editor for refactoring, ....)
 
 - Next meeting: 
-  - See [next](https://github.com/pynxton/minutes/wiki/Next-meeting)
+  - See [next](https://github.com/pynxton/minutes/wiki/Next-meeting) meeting page
   - preliminary agenda: lightning talks (C integration / Cython)
 
 
