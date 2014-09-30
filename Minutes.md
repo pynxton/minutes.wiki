@@ -1,5 +1,15 @@
 30 Sept 2014
 ==============
+Where: EBI south building, courtyard room.
+When: 12.45
+Attendance: 14
+
+- lightning talks
+    - introduction to standard scientific package via ipython notebook (Peter)
+    - virtualenv talks (simon)
+
+- general discussions
+
 
 
 23 Sept 2014
