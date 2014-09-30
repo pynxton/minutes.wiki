@@ -6,10 +6,10 @@ Attendance: 14
 
 - lightning talks
     - introduction to standard scientific package via ipython notebook (Peter C)
-      [notebook](https://github.com/pynxton/lightning-talks/blob/master/ipython_intro.ipynb)
+      [notebook](https://github.com/pynxton/lightning-talks/blob/master/ipython_intro.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/ipython_intro.ipynb)
     - virtualenv demonstration/talk (simon). If interested, please have a look at the official [virtualenv doc](http://virtualenv.readthedocs.org/en/latest/)
-    - Networkx and CellNopt (thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
-    - matplotlib/mpld3 (Thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
+    - Networkx and CellNopt (thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
+    - matplotlib/mpld3 (Thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
 
 - General discussions took place around the lighting talks: (pandas, editor for refactoring, ....)
 
@@ -45,5 +45,4 @@ Attendance: 27
   - preliminary agenda: lightning talks and possibly a discussion about virtualenv or equivalent tool ?
   - setting up an anaconda environment on your laptop or Unix home directory
   - Introduction to Scientific Python stack with example notebook
-
 
