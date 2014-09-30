@@ -14,7 +14,7 @@ Attendance: 14
 - General discussions took place around the lighting talks: (pandas, editor for refactoring, ....)
 
 - Next meeting: 
-  - Tuesday 7th October 12.45 courtyard room 
+  - See [next](https://github.com/pynxton/minutes/wiki/Next-meeting)
   - preliminary agenda: lightning talks (C integration / Cython)
 
 
