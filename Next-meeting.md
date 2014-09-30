@@ -1,12 +1,10 @@
-**When:**  Tuesday 30th 2014
+**When:**  Tuesday 7/October/2014 at 12.45
 
 **Where:** Courtyard room
 
 **What:** Draft/proposed agenda
-- 3-4 lightning talks
-- discussions about github pynxton and/or collaborative platform
-- polls on beginners/advanced users wishlists
-- virtualenv explanation but may be complicated for beginners ?
+- 3-4 lightning talks including c integration and Cython
+
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . THe filename should be:
 
