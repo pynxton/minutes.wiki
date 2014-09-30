@@ -7,7 +7,7 @@ Attendance: 14
 - lightning talks
     - introduction to standard scientific package via ipython notebook (Peter C)
       [notebook](https://github.com/pynxton/lightning-talks/blob/master/ipython_intro.ipynb)
-    - virtualenv demonstration/talk (simon)
+    - virtualenv demonstration/talk (simon). If interested, please have a look at the official [virtualenv doc](http://virtualenv.readthedocs.org/en/latest/)
     - Networkx and CellNopt (thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
     - matplotlib/mpld3 (Thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
 
