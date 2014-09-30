@@ -1,5 +1,6 @@
 See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list of minutes
-- Minutes of the [23/9](https://github.com/pynxton/minutes/wiki/Minutes#23-sept-2014) meeting
+- Minutes of the [30/9/2014](https://github.com/pynxton/minutes/wiki/Minutes#30-sept-2014) meetin
+- Minutes of the [23/9/2014](https://github.com/pynxton/minutes/wiki/Minutes#23-sept-2014) meeting
 
 ## Future meetings
 - Currently, meetings are held at 12.45 to 13.45-14.00
