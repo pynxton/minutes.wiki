@@ -9,7 +9,7 @@ Attendance: 14
       [notebook](https://github.com/pynxton/lightning-talks/blob/master/ipython_intro.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/ipython_intro.ipynb)
     - virtualenv demonstration/talk (simon). If interested, please have a look at the official [virtualenv doc](http://virtualenv.readthedocs.org/en/latest/)
     - Networkx and CellNopt (thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
-    - matplotlib/mpld3 (Thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
+    - matplotlib/mpld3 (Thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_sept_cokelaer_mpld3.ipynb) or [nbviewer](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_sept_cokelaer_mpld3.ipynb)
 
 - General discussions took place around the lighting talks: (pandas, editor for refactoring, ....)
 
