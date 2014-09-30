@@ -11,8 +11,11 @@ Attendance: 14
     - Networkx and CellNopt (thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
     - matplotlib/mpld3 (Thomas C) [notebook](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_networkx.ipynb)
 
+- general discussions (pandas, editor for refactoring, ....)
 
-- general discussions
+- Next meeting: 
+  - Tuesday 7th October 12.45 courtyard room 
+  - preliminary agenda: lightning talks (C integration / Cython)
 
 
 
