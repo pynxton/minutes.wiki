@@ -8,7 +8,7 @@
 - Lightning talks
   - c integration  5-10 minutes
   - Cython         5-10 minutes
-  - Chistof's talk 5-10 minutes
+  - 
 - General discussions 
    - beginner course planning
 
