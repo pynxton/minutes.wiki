@@ -17,3 +17,8 @@ For lightning talks, please use https://github.com/pynxton/lightning-talks . THe
     <year>_<month>_<name>_<subject>.<extension>
 
 Either in PDF or a python notebook (encouraged)
+
+
+Next meeting  14 Oct
+
+- Chistof's talk 5-10 minutes
