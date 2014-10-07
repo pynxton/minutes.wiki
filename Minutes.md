@@ -1,24 +1,26 @@
 7th Oct 2014
 ==============
-:Where: EBI south building, courtyard room.
-:When: 12.45
-:Attendance: 20
+
+**where**: EBI south building, courtyard room.
+
+**When**: 12.45
+
+**Attendance**: 20
 
 - round table
 - lightning talks
     - cython talk within ipython notebook [here](https://github.com/pynxton/lightning-talks)
       magic extension covering: lprun, timeit, cython (option -a). General discussions, numpy, numba, ...
-    - Integration C lib within python with ctypes; example of readdir under linux as an alternative to os.walk; 
+    - Talk on integrated C lib within python with ctypes. 2 examples used to illustrate ctypes were shown including the readdir implementation (faster version of os.walk not provided with python standard module ) 
 - general discussions
-   - beginner course starting on 16 or 17th 
+   - beginner course starting on 16th of October 4pm. place to be announced
    - format of lightning talks. shorten talks ? mix feeling
-   - use github pynxton. send again. 
-   - next talks
-   - san diego course 
-   - talk about common errors
-   - 
+   - use github pynxton to add talks. 
+   - next talks includes Crhistof's talk. more to be announced
+   - San diego course for beginners is a good starting point
+   - idea for future talk: list of common python or design pattern errors
 
-next meeting 14/10 courtyard
+**next meeting 14/10 courtyard 12.45**
 
 
 30 Sept 2014
