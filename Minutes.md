@@ -1,8 +1,8 @@
 7th Oct 2014
 ==============
-Where: EBI south building, courtyard room.
-When: 12.45
-Attendance: 20
+:Where: EBI south building, courtyard room.
+:When: 12.45
+:Attendance: 20
 
 - round table
 - lightning talks
