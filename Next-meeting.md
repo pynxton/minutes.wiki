@@ -10,6 +10,8 @@
   - Cython         5-10 minutes
 - General discussions 
    - beginner course planning
+   - Using/joining the Pynxton github
+   - ideas for future lighting talks and contributions
 
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . THe filename should be:
