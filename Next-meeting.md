@@ -1,4 +1,4 @@
-**When:**  Tuesday 7/October/2014 at 12.45
+**When:**  Tuesday 14/October/2014 at 12.45
 
 **Where:** Courtyard room
 
@@ -6,15 +6,12 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-  - c integration  5-10 minutes
-  - Cython         5-10 minutes
+  - Cristof's talk
+  - 1-2 volunteers required
 - General discussions 
-   - beginner course planning
-   - Using/joining the Pynxton github
-   - ideas for future lighting talks and contributions
 
 
-For lightning talks, please use https://github.com/pynxton/lightning-talks . THe filename should be:
+For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
 
     <year>_<month>_<name>_<subject>.<extension>
 
