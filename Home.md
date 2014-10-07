@@ -4,5 +4,32 @@ See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list o
 
 ## Future meetings
 - Currently, meetings are held at 12.45 to 13.45-14.00
-- Those dates are booked:  7/10, 14/10, 21/10,    - Courtyard
-- And this one 28/10  in the GARDEN ROOM 
+
+| date    |     where         | 
+|---------|-------------------|
+| 7 Oct   | Courtyard         |
+| 14 Oct  | Courtyard         |
+| 21 Oct  | Courtyard         |
+| 28 Oct  | **GARDEN ROOM**   |
+| 4 Nov   | NO ROOM yet       |
+| 11 Nov  | **Ickleton**      |
+| 18 Nov  | Courtyard         |
+| 25 Nov  | Courtyard         |
+| 2 Dec   | Courtyard         |
+| 9 Dec   | **Ickleton**      |
+| 16 Dec  | Mediasuite 14seats|
+
+
+Booked room for the course on Thursday 4-5 pm
+
+| date    |     where         | 
+|---------|-------------------|
+| 16 Oct  | Meadow            |
+| 23 Oct  | Meadow            |
+| 30 Oct  | Meadow            |
+| 6  Nov  | Meadow            |
+| 13 Nov  | Meadow            |
+| 20 Nov  | Ickleton          |
+| 27 Nov  | Meadow            |
+| 4 Dec   | Ickleton          |
+| 18 Dec  | Meadow            |
