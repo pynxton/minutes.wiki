@@ -6,10 +6,9 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-  - ? Cristof's talk ?
   - Marco on "offline" ipython notebooks for reproducible research
   - Matthew (REST)
-
+- The python course on the campus
 - General discussions 
 
 
