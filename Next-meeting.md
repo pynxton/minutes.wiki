@@ -8,7 +8,8 @@
 - Lightning talks
   - ? Cristof's talk ?
   - Marco on "offline" ipython notebooks for reproducible research
-  - 1-2 volunteers required
+  - Matthew (REST)
+
 - General discussions 
 
 
