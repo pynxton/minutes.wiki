@@ -10,7 +10,7 @@
   - Marco on "offline" ipython notebooks for reproducible research
   - Matthew (transposing a large non-sparse matrix without fixed width fields)
 - General discussions 
-   - The python course on the campus
+
 
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
