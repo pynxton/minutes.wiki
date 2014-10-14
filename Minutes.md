@@ -11,8 +11,8 @@
 - Lightning talks
   - christof's talk [vbmfa talk (notebook)](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_angermueller_vbmfa/2014_oct_angermueller_vbmfa.ipynb)
   - Marco on "offline" ipython notebooks for reproducible research [ipython offline pdf](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_galardini_reproducible.pdf)
-  - Matthew about REST [notebook link](https://github.com/pynxton/lightning-talks/tree/master/2014_oct_mr13_pythonrestapi)
-  - transposing a large non-sparse matrix without fixed width fields presenting by Matthew
+  - MatthewR about REST [notebook link](https://github.com/pynxton/lightning-talks/tree/master/2014_oct_mr13_pythonrestapi)
+  - MatthewA [transposing a large non-sparse matrix without fixed width fields](https://github.com/mcast/text-matrix-transpose)
 - General discussions 
    - beginner course starting on 16th of October 4pm Meadow room.
 
