@@ -1,3 +1,30 @@
+14th Oct 2014
+==============
+
+**where**: EBI south building, courtyard room.
+
+**When**: 12.45
+
+**Attendance**: 15
+
+- Round table (what's new and/or quick introduction) 5-10 minutes
+- Lightning talks
+  - christof's talk https://github.com/pynxton/lightning-talks/tree/master/2014_oct_angermueller_vbmfa
+  - Marco on "offline" ipython notebooks for reproducible research [https://github.com/pynxton/lightning-talks/blob/master/2014_oct_galardini_reproducible.pdf]
+  - Matthew about REST https://github.com/pynxton/lightning-talks/tree/master/2014_oct_mr13_pythonrestapi
+  - transposing a large non-sparse matrix without fixed width fields
+- General discussions 
+
+
+
+For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
+
+    <year>_<month>_<name>_<subject>.<extension>
+
+Either in PDF or a python notebook (encouraged)
+
+
+
 7th Oct 2014
 ==============
 
