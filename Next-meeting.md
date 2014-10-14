@@ -6,7 +6,7 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-    - to be announced
+    - Thomas: BioServices overview. 
 - General discussions 
 
 
