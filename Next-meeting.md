@@ -1,4 +1,4 @@
-**When:**  Tuesday 14/October/2014 at 12.45
+**When:**  Tuesday 21/October/2014 at 12.45
 
 **Where:** Courtyard room
 
@@ -6,10 +6,7 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-  * christof's talk
-  - Marco on "offline" ipython notebooks for reproducible research
-  - Matthew about REST 
-  - transposing a large non-sparse matrix without fixed width fields
+    - to be announced
 - General discussions 
 
 
