@@ -9,21 +9,12 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-  - christof's talk https://github.com/pynxton/lightning-talks/tree/master/2014_oct_angermueller_vbmfa
-  - Marco on "offline" ipython notebooks for reproducible research [https://github.com/pynxton/lightning-talks/blob/master/2014_oct_galardini_reproducible.pdf]
-  - Matthew about REST https://github.com/pynxton/lightning-talks/tree/master/2014_oct_mr13_pythonrestapi
-  - transposing a large non-sparse matrix without fixed width fields
+  - christof's talk [vbmfa talk (notebook)](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_angermueller_vbmfa/2014_oct_angermueller_vbmfa.ipynb)
+  - Marco on "offline" ipython notebooks for reproducible research [ipython offline pdf](https://github.com/pynxton/lightning-talks/blob/master/2014_oct_galardini_reproducible.pdf)
+  - Matthew about REST [notebook link](https://github.com/pynxton/lightning-talks/tree/master/2014_oct_mr13_pythonrestapi)
+  - transposing a large non-sparse matrix without fixed width fields presenting by Matthew
 - General discussions 
-
-
-
-For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
-
-    <year>_<month>_<name>_<subject>.<extension>
-
-Either in PDF or a python notebook (encouraged)
-
-
+   - beginner course starting on 16th of October 4pm Meadow room.
 
 7th Oct 2014
 ==============
