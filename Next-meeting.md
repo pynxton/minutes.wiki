@@ -9,7 +9,7 @@
   * christof's talk
   - Marco on "offline" ipython notebooks for reproducible research
   - Matthew about REST 
-  - Matthew (transposing a large non-sparse matrix without fixed width fields)
+  - transposing a large non-sparse matrix without fixed width fields
 - General discussions 
 
 
