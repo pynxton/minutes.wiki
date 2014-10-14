@@ -1,5 +1,6 @@
 See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list of minutes
 
+- Minutes of the [14/10/2014](https://github.com/pynxton/minutes/wiki/Minutes#14th-oct-2014) meeting
 - Minutes of the [7/10/2014](https://github.com/pynxton/minutes/wiki/Minutes#7th-oct-2014) meeting
 - Minutes of the [30/9/2014](https://github.com/pynxton/minutes/wiki/Minutes#30-sept-2014) meeting
 - Minutes of the [23/9/2014](https://github.com/pynxton/minutes/wiki/Minutes#23-sept-2014) meeting
