@@ -13,7 +13,7 @@ See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list o
 | 7 Oct   | Courtyard         |
 | 14 Oct  | Courtyard         |
 | 21 Oct  | Courtyard         |
-| 28 Oct  | **GARDEN ROOM**   |
+| 28 Oct  | **copper room**   |
 | 4 Nov   | A3-01 (10 seats)  |  
 | 11 Nov  | **Ickleton**      |
 | 18 Nov  | Courtyard         |
