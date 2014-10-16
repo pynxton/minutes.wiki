@@ -8,6 +8,7 @@
 - Lightning talks
     - Thomas: BioServices overview. 
 - General discussions 
+    - Pynxton group 
 
 
 
