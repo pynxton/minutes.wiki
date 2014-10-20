@@ -8,7 +8,7 @@
 - Lightning talks
     - Thomas: BioServices overview. 
 - General discussions 
-    - Pynxton group 
+    - Pynxton group /github pages
     - Python challenge (10 minutes)
 
 
