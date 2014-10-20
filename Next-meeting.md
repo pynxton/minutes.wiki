@@ -9,7 +9,7 @@
     - Thomas: BioServices overview. 
 - General discussions 
     - Pynxton group /github pages
-    - Python challenge (10 minutes)
+    - Python challenge 
 
 
 
