@@ -6,10 +6,10 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-    - Thomas: BioServices overview. 
+    - Thomas: BioServices overview. (5-10 minutes)
 - General discussions 
-    - Pynxton group /github pages
-    - Python challenge 
+    - Pynxton group /github pages (5 minutes)
+    - Python challenge  (10-15 minutes)
 
 
 
