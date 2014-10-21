@@ -1,17 +1,15 @@
-**When:**  Tuesday 21/October/2014 at 12.45
+**When:**  Tuesday 28/October/2014 at 12.45
 
-**Where:** Courtyard room
+**Where:** to be confirmed (could be copper room at EBI but we are looking for a bigger room)
 
 **What:** Draft/proposed agenda
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
-    - Thomas: BioServices overview. (5-10 minutes)
+
 - General discussions 
-    - Pynxton group /github pages (5 minutes)
+    - Pynxton group 
     - Python challenge  (10-15 minutes)
-
-
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
 
