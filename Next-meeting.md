@@ -6,6 +6,8 @@
 
 - Round table (what's new and/or quick introduction) 5-10 minutes
 - Lightning talks
+    - Peter: introduction to Python libraries dedicated to network manipulation (networkx, igraph,...)
+    - Volunteer welcome for 1 talk
 
 - General discussions 
     - Pynxton group 
