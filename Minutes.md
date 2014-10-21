@@ -7,7 +7,7 @@
 
 - General discussions 
     - The Python course on the campus has started last Thursday (16th Oct) on basics introduction about Python. Next session (23d of October) will keep going with data structures and programming.
-    - Discussions about sharnig code. We gave a quick overview https://github.com/biokit/biokit which has been started to gather common piece of code that could be useful for everybody to solve biological problems.
+    - Discussions about sharing code. We gave a quick overview https://github.com/biokit/biokit which has been started to gather common piece of code that could be useful for everybody to solve biological problems.
     - Discussions about proposing challenges in Python. [rosalind](rosalind.info) was discussed about
     - Discussions about the Pynxton mailing lists. We've reached 100 users. 
 
