@@ -1,3 +1,31 @@
+21 Oct 2014
+===============
+
+- Round table 
+- Lightning talks
+    - Thomas: BioServices overview. [See this notebook](http://nbviewer.ipython.org/github/pynxton/lightning-talks/blob/master/2014_oct_cokelaer_bioservices.ipynb)
+
+- General discussions 
+    - The Python course on the campus has started last Thursday (16th Oct) on basics introduction about Python. Next session (23d of October) will keep going with data structures and programming.
+    - Discussions about sharnig code. We gave a quick overview https://github.com/biokit/biokit which has been started to gather common piece of code that could be useful for everybody to solve biological problems.
+    - Discussions about proposing challenges in Python. [rosalind](rosalind.info) was discussed about
+    - Discussions about the Pynxton mailing lists. We've reached 100 users. 
+
+Proposed topics for future discussions:
+
+- web framework
+- on networks
+- machine learning. 
+- git usage
+
+
+
+
+
+
+
+
+
 14th Oct 2014
 ==============
 
