@@ -1,6 +1,6 @@
 **When:**  Tuesday 28/October/2014 at 12.45
 
-**Where:** to be confirmed (could be copper room at EBI but we are looking for a bigger room)
+**Where:** Green Room (according to Peter a beautifully serene room in Hinxton Hall overlooking the lawn, wood floor and decorated panelling make an ideal board room !!!)
 
 **What:** Draft/proposed agenda
 
