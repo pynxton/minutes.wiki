@@ -1,5 +1,7 @@
 21 Oct 2014
 ===============
+**Where: EBI courtyard**
+**Attendance**: 12
 
 - Round table 
 - Lightning talks
@@ -23,15 +25,10 @@ Proposed topics for future discussions:
 
 
 
-
-
-
 14th Oct 2014
 ==============
 
 **where**: EBI south building, courtyard room.
-
-**When**: 12.45
 
 **Attendance**: 15
 
@@ -48,8 +45,6 @@ Proposed topics for future discussions:
 ==============
 
 **where**: EBI south building, courtyard room.
-
-**When**: 12.45
 
 **Attendance**: 20
 
