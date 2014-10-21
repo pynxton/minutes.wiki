@@ -10,16 +10,16 @@ See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list o
 ## Future meetings
 - Currently, meetings are held at 12.45 to 13.45-14.00
 
-| date    |     where         | 
-|---------|-------------------|
-| 28 Oct  | **copper room**   |
-| 4 Nov   | A3-01 (10 seats)  |  
-| 11 Nov  | **Ickleton**      |
-| 18 Nov  | Courtyard         |
-| 25 Nov  | Courtyard         |
-| 2 Dec   | Courtyard         |
-| 9 Dec   | **Ickleton**      |
-| 16 Dec  | Mediasuite 14seats|
+| date    |     where              | 
+|---------|------------------------|
+| 28 Oct  | **copper room(TBC)**   |
+| 4 Nov   | A3-01 (10 seats)       |  
+| 11 Nov  | **Ickleton**           |
+| 18 Nov  | Courtyard              |
+| 25 Nov  | Courtyard              |
+| 2 Dec   | Courtyard              |
+| 9 Dec   | **Ickleton**           |
+| 16 Dec  | Mediasuite 14seats     |
 
 
 Booked room for the course on Thursday 4-5 pm
