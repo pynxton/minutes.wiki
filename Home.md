@@ -1,5 +1,7 @@
 See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list of minutes
 
+
+- Minutes of the [21/10/2014](https://github.com/pynxton/minutes/wiki/Minutes#21-oct-2014) meeting
 - Minutes of the [14/10/2014](https://github.com/pynxton/minutes/wiki/Minutes#14th-oct-2014) meeting
 - Minutes of the [7/10/2014](https://github.com/pynxton/minutes/wiki/Minutes#7th-oct-2014) meeting
 - Minutes of the [30/9/2014](https://github.com/pynxton/minutes/wiki/Minutes#30-sept-2014) meeting
@@ -10,9 +12,6 @@ See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list o
 
 | date    |     where         | 
 |---------|-------------------|
-| 7 Oct   | Courtyard         |
-| 14 Oct  | Courtyard         |
-| 21 Oct  | Courtyard         |
 | 28 Oct  | **copper room**   |
 | 4 Nov   | A3-01 (10 seats)  |  
 | 11 Nov  | **Ickleton**      |
