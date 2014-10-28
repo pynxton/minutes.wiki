@@ -1,3 +1,17 @@
+28 Oct 2014
+===============
+**Attendance** : 10 and a few apologies for absence
+
+- Round table for newcomers
+- Lightning talks
+    - Peter: OVerview of Python libraries related to network/graph analysis. There was lots of information here. We've seen advantages and drawbacks of some of them: networkx/igraph/graph_tool.
+We've also seen less known packages such as rexter, neo4j. Discussions were also about machine learning tools such as scikit-learn / theano / pylons. 
+
+- General discussions 
+    - Python challenges: you may start to propose some challenges to the groupd from simple ones to more complicated ones. We've discussed a simple caes (DNA complement) but also more complex ones (DNA graph representation). Stay tuned for more information to come
+    - Various information related to the meeting have been circulated to the group (e.g., San Diego bioinformatics course)
+
+
 21 Oct 2014
 ===============
 **Where:** EBI courtyard
