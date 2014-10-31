@@ -13,7 +13,7 @@ See [minutes](https://github.com/pynxton/minutes/wiki/Minutes) page for a list o
 | date    |     where              | 
 |---------|------------------------|
 | 28 Oct  | **green room**   |
-| 4 Nov   | A3-01 (10 seats)       |  
+| 4 Nov   | **Meadown room (south building EBI)**       |  
 | 11 Nov  | **Ickleton**           |
 | 18 Nov  | Courtyard              |
 | 25 Nov  | Courtyard              |
