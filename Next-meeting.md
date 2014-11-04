@@ -1,6 +1,6 @@
-**When:**  Tuesday 4/Nov/2014 at 12.45
+**When:**  Tuesday 11/Nov/2014 at 12.45
 
-**Where:** Meadow room
+**Where:** Incklton room
 
 **What:** Draft/proposed agenda
 
@@ -9,7 +9,6 @@
     - Update on the course
 - Challenges:
     - update on challenges
-        - DNA complement
         - K-mer clump
     - Organisation of the challenges
 - General discussions 
