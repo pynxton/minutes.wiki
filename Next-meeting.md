@@ -6,8 +6,6 @@
 
 - what's new 
     - Update on the course
-- Lightning talks
-    - Volunteer welcome for 1 talk of 5-10 minutes
 - Challenges:
     - update on challenges
         - DNA complement
