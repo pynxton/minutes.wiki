@@ -1,3 +1,18 @@
+4 Nov 2014
+===============
+**Attendance** : 6 and a few apologies for absence c (below 5, I will not write it down ;-) )
+
+- General discussions/ question/answers
+- Challenges:
+    - kmer discussion (postponed for next week)
+    - dna complement: overview of different strategies using BioPython, Cython, pure C, pure Python, Pandas and so on.
+    - discussions about organisation. 
+        - Please us https://github.com/pynxton/challenges to enter new challenges.
+        - Possible proposal: organise people in pairs (beginner/advance) to tackle challenges.
+        - Hall of Fame ?
+
+
+
 28 Oct 2014
 ===============
 **Attendance** : 10 and a few apologies for absence
