@@ -1,6 +1,6 @@
 **When:**  Tuesday 11/Nov/2014 at 12.45
 
-**Where:** Incklton room
+**Where:** Inckleton room
 
 **What:** Draft/proposed agenda
 
