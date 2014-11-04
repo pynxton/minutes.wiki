@@ -10,6 +10,8 @@
     - Volunteer welcome for 1 talk of 5-10 minutes
 - Challenges:
     - update on challenges
+        - DNA complement
+        - K-mer clump
     - Organisation of the challenges
 - General discussions 
     - Pynxton group 
