@@ -10,7 +10,7 @@
         - Please us https://github.com/pynxton/challenges to enter new challenges.
         - Possible proposal: organise people in pairs (beginner/advance) to tackle challenges.
         - Hall of Fame ?
-
+- Future meetings could also include coding session ?
 
 
 28 Oct 2014
