@@ -5,6 +5,7 @@
 **What:** Draft/proposed agenda
 
 - what's new 
+    - General updates
     - Update on the course
 - Challenges:
     - update on challenges
