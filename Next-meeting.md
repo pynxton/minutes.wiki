@@ -8,8 +8,6 @@
     - General updates
     - Update on the course
 - Challenges:
-    - update on challenges
-        - K-mer clump
     - Organisation of the challenges
 - General discussions 
     - Pynxton group 
