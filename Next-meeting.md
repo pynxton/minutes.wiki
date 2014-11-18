@@ -2,11 +2,8 @@
 
 **Where:** Courtyard room
 
-**What:** Draft/proposed agenda
+**What:** Coding session
 
-- what's new 
-    - General updates
-    - Update on the course
 - Challenges:
     - kmer
     - dna complement
