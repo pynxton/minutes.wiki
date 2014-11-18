@@ -9,7 +9,7 @@
 
 
 - Challenges:
-    - dna complement challenge added by Alistair
+    - dna complement challenge added by Alistair https://github.com/pynxton/challenges/tree/master/reverse_complement
     - kmer discussion postpone for next week
 
 - discussions about organisation. 
