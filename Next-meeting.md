@@ -1,6 +1,6 @@
-**When:**  Tuesday 11/Nov/2014 at 12.45
+**When:**  Tuesday 25/Nov/2014 at 12.45
 
-**Where:** Inckleton room
+**Where:** Courtyard room
 
 **What:** Draft/proposed agenda
 
@@ -8,7 +8,9 @@
     - General updates
     - Update on the course
 - Challenges:
-    - Organisation of the challenges
+    - kmer
+    - dna complement
+
 - General discussions 
     - Pynxton group 
 
