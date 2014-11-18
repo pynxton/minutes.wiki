@@ -5,27 +5,21 @@
 - General discussions/ question/answers
 - Talks:
     - Overview of Celery (Irina) explaining how to use Celery for task management with examples and application to its usage on Sanger LSF cluster and tutorial. See http://www.celeryproject.org/ for details
++ GUI to check status of workers/tasks and so on
 
-    - kmer discussions: Simon 
 
 - Challenges:
-    - kmer discussion 
-    - dna complement: 
+    - dna complement challenge added by Alistair
+    - kmer discussion postpone for next week
 
 - discussions about organisation. 
-    - Please us https://github.com/pynxton/challenges to enter new challenges.
-    - Possible proposal: organise people in pairs (beginner/advance) to tackle challenges.
-    - Hall of Fame ?
-- Future meetings could also include coding session ?
-
- Interesting linkg discussed about : http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/basic/CytoscapeREST_Basic2.ipynb
+    - we will alternate talks and coding sessions in the future 
+- Interesting linkg discussed about : http://nbviewer.ipython.org/github/idekerlab/cy-rest-python/blob/develop/basic/CytoscapeREST_Basic2.ipynb
 
 11 Nov 2014
 ===============
 
 - General discussions/ question/answers
-
-
 
 4 Nov 2014
 ===============
