@@ -1,15 +1,10 @@
-**When:**  Tuesday 25/Nov/2014 at 12.45
+**When:**  Tuesday 2/Dev/2014 at 12.45
 
 **Where:** Courtyard room
 
-**What:** Coding session
+**What:** Taalks
+- Ipython parallelisation
 
-- Challenges:
-    - kmer
-    - dna complement
-
-- General discussions 
-    - Pynxton group 
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
 
