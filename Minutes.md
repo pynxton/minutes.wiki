@@ -1,3 +1,14 @@
+25 Nov 2014
+==============
+**Attendance** : 6
+
+* Today we had a code review on the DNA reverse complement on large file
+* General dicussions around python modules for databases
+* API to be provided to ease code comparison
+
+
+
+
 18 Nov 2014
 ===============
 **Attendance** : 10 
