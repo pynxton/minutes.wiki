@@ -2,8 +2,10 @@
 
 **Where:** Courtyard room
 
-**What:** Taalks
-- Ipython parallelisation
+**What:** Talks
+- Ipython parallelisation (Peter C.)
+- Introduction to the Django Framework (Anton P.)
+
 
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
