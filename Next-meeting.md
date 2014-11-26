@@ -5,6 +5,7 @@
 **What:** Talks
 - Ipython parallelisation (Peter C.)
 - Introduction to the Django Framework (Anton P.)
+- Accessing to the Ensembl REST API from Python (Thomas C.)
 
 
 
