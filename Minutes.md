@@ -1,3 +1,15 @@
+2 Nov 2014
+=================
+**Attendance**: 11
+
+* A talk about accessing Ensembl REST API from Bioservices (Thomas C.) and discussion about Ensembl
+* A talk about Django Framework from Anton P.
+* Discussions about next meetings: 
+    - keep the short talks in the futures.  
+    - alternate session on talks and coding sessions
+    - ideas of talks from external people 
+
+
 25 Nov 2014
 ==============
 **Attendance** : 6
