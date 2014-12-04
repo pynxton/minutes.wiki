@@ -8,6 +8,7 @@
     - keep the short talks in the futures.  
     - alternate session on talks and coding sessions
     - ideas of talks from external people 
+    - no session the 18th of December. We'll start back in January with a coding session.
 
 
 25 Nov 2014
