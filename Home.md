@@ -6,6 +6,17 @@
 | 2 Dec   | Courtyard              |
 | 9 Dec   | **copper**             |
 
+For 2015, Courtyard booked on Tuesday's 12.30-2 except 
+
+17 February
+24 February
+3 March
+31 March
+7 April
+12 May 
+
+where it will be in the hall view room
+
 
 ## Minutes summary
 
