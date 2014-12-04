@@ -3,7 +3,7 @@
 **Attendance**: 11
 
 * A talk about accessing Ensembl REST API from Bioservices (Thomas C.) and discussion about Ensembl
-* A talk about Django Framework from Anton P.
+* A talk about Django Framework from Anton P.  See https://github.com/pynxton/lightning-talks/tree/master/2014
 * Discussions about next meetings: 
     - keep the short talks in the futures.  
     - alternate session on talks and coding sessions
