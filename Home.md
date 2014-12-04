@@ -4,8 +4,8 @@
 | date    |     where              | 
 |---------|------------------------|
 | 2 Dec   | Courtyard              |
-| 9 Dec   | **Ickleton**           |
-| 16 Dec  | Mediasuite 14seats     |
+| 9 Dec   | **copper**             |
+
 
 ## Minutes summary
 
