@@ -1,11 +1,10 @@
-**When:**  Tuesday 2/Dev/2014 at 12.45
+**When:**  Tuesday 9/Dec/2014 at 12.45
 
 **Where:** Courtyard room
 
-**What:** Talks
-- Ipython parallelisation (Peter C.)
-- Introduction to the Django Framework (Anton P.)
-- Accessing to the Ensembl REST API from Python (Thomas C.)
+**What:** general coding session
+
+Bring your problems. We'll work by pair with informal discussions
 
 
 
