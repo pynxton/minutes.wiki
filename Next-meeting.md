@@ -1,6 +1,6 @@
 **When:**  Tuesday 9/Dec/2014 at 12.45
 
-**Where:** Courtyard room
+**Where:** Copper room (main EBI building; same building as courtyard room. First floor.) 
 
 **What:** general coding session
 
