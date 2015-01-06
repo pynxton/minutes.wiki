@@ -1,3 +1,10 @@
+9 Dec 2014
+=============
+
+* general coding session and design of tools/software to benchmark code for the challenge.
+
+
+
 2 Dec 2014
 =================
 **Attendance**: 11
