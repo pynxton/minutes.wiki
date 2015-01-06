@@ -1,4 +1,4 @@
-**When:**  Tuesday 9/Dec/2014 at 12.45
+**When:**  Tuesday 13/Jan/2015 at 12.45
 
 **Where:** Copper room (main EBI building; same building as courtyard room. First floor.) 
 
