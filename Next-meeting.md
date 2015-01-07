@@ -4,7 +4,9 @@
 
 **What:** general coding session
 
-Bring your problems. We'll work by pair with informal discussions
+* Find a logo for the group https://github.com/pynxton
+* Discuss about challenges and how to use benachmark tool for the challenges
+* Discuss organisaton of bioinformatics course to be given by the group
 
 
 
