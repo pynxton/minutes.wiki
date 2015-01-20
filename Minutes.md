@@ -8,6 +8,9 @@
     * ipython + visualisation: http://pyvideo.org/video/2211/dynamic-visualisation-in-the-ipython-notebook
 
 * get a git/github tutorial
+* organise a talk session on python/javascript toolshttp://www.sanger.ac.uk/
+* send general email to all@ebi, all@sanger
+* 
 
 13 Jan 2015
 =============
