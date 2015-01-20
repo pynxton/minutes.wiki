@@ -4,7 +4,7 @@
 
 **What:** organisation and general meeting
 
-
+* inform the the campus mailing list of the existence of this group
 * For those who are interested, we'd like to organise a Python course that focuses on bioinformatics tools. Similarly to what was done last year for Python beginners.
   We will need to find people who are interested to contribute/participate. Today, we'll think about the contents.
 * Select some python course on pyvideo.org to show during the next meetings: we'll create a sub-group that would be in charge of identifying nice videos to show during the talk sessions
