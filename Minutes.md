@@ -1,3 +1,14 @@
+20 Jan 2015
+=============
+
+
+13 Jan 2015
+=============
+
+* General discussions about the group 
+* (temporary logo for the github)
+* 
+
 9 Dec 2014
 =============
 
