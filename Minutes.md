@@ -4,7 +4,8 @@
 * pyvideo selections
     * xml 
     * machine learning: (scikit-learn)
-    * 
+    * ipython notebook (display and widget)
+    * ipython + visualisation: http://pyvideo.org/video/2211/dynamic-visualisation-in-the-ipython-notebook
 
 * get a git/github tutorial
 
