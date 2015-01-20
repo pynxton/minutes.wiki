@@ -1,21 +1,19 @@
 ## Future meetings
-- Currently, meetings are held at 12.45 to 13.45-14.00
+- Currently, meetings are held at 12.45 to 13.45-14.00 in the **courtyard room**
+except for those dates
 
 | date    |     where              | 
 |---------|------------------------|
-| 2 Dec   | Courtyard              |
-| 9 Dec   | **copper**             |
+| 17 Feb  | hall view              |
+| 24 Feb  | hall view              |
+| 3 March | hall view              |
+| 31 Mar  | hall view              |
+| 7 April |  hall view             |
+|12 May   |  hall view             |
 
-For 2015, Courtyard booked on Tuesday's 12.30-2 except 
 
-17 February
-24 February
-3 March
-31 March
-7 April
-12 May 
 
-where it will be in the hall view room
+
 
 
 ## Minutes summary
