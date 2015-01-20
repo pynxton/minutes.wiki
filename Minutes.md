@@ -1,6 +1,12 @@
 20 Jan 2015
 =============
 
+* pyvideo selections
+    * xml 
+    * machine learning: (scikit-learn)
+    * 
+
+* get a git/github tutorial
 
 13 Jan 2015
 =============
