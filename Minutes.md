@@ -4,7 +4,9 @@
 * pyvideo selections
     * xml 
     * machine learning: (scikit-learn)
-    * ipython notebook (display and widget) http://pyvideo.org/video/2743/fundamentals-of-the-ipython-display-architecture
+    * ipython notebook (display and widget)
+        * http://pyvideo.org/video/2743/fundamentals-of-the-ipython-display-architecture (4 hours)
+        * first 8 minutes is machine setup and local/real-time help
     * ipython + visualisation: http://pyvideo.org/video/2211/dynamic-visualisation-in-the-ipython-notebook
 
 * get a git/github tutorial
