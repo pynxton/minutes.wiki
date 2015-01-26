@@ -12,6 +12,10 @@
         * to 1:11:00   security, client (JS) and server (Python)
         * to 1:17:00   break
         * to 1:35:00   exercise on displaying images, including animations
+        * to 1:43:00   exercise on SoundClound, JSON representation, Gist access
+        * to 2:00:00   matplotlib, drawing Gaussians, defining a formatter for a type
+        * to 2:13:00   custom display logic
+        * ...high level widgets, interactivity
     * ipython + visualisation: http://pyvideo.org/video/2211/dynamic-visualisation-in-the-ipython-notebook
 
 * get a git/github tutorial
