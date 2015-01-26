@@ -6,7 +6,12 @@
     * machine learning: (scikit-learn)
     * ipython notebook (display and widget)
         * http://pyvideo.org/video/2743/fundamentals-of-the-ipython-display-architecture (4 hours)
-        * first 8 minutes is machine setup and local/real-time help
+        * to    8:00   machine setup and local/real-time help
+        * to   32:00   iPython intro and familiarisation
+        * to 1:03:00   output format types and how they work
+        * to 1:11:00   security, client (JS) and server (Python)
+        * to 1:17:00   break
+        * to 1:35:00   exercise on displaying images, including animations
     * ipython + visualisation: http://pyvideo.org/video/2211/dynamic-visualisation-in-the-ipython-notebook
 
 * get a git/github tutorial
