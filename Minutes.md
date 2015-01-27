@@ -17,6 +17,7 @@
         * to 2:13:00   custom display logic
         * ...high level widgets, interactivity
     * ipython + visualisation: http://pyvideo.org/video/2211/dynamic-visualisation-in-the-ipython-notebook
+    * Pandas. there is a nice intro that could be shown at http://pyvideo.org/video/2551/a-visual-guide-to-pandas
 
 * get a git/github tutorial
 * organise a talk session on python/javascript toolshttp://www.sanger.ac.uk/
