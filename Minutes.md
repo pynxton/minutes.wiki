@@ -5,7 +5,7 @@
     * xml 
     * machine learning: (scikit-learn)
     * ipython notebook (display and widget)
-        * http://pyvideo.org/video/2743/fundamentals-of-the-ipython-display-architecture (4 hours)
+        * http://pyvideo.org/video/2743/fundamentals-of-the-ipython-display-architecture (4 hours) based on https://github.com/ipython/ipython-in-depth/commit/25cdb68c
         * to    8:00   machine setup and local/real-time help
         * to   32:00   iPython intro and familiarisation
         * to 1:03:00   output format types and how they work
