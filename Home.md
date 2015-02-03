@@ -4,6 +4,7 @@ except for those dates
 
 | date    |     where              | 
 |---------|------------------------|
+|  10 Feb |  A3-01                 |
 | 17 Feb  | hall view              |
 | 24 Feb  | hall view              |
 | 3 March | hall view              |
