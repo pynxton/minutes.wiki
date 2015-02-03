@@ -1,3 +1,8 @@
+3 Feb 2015
+===========
+
+* coding session in pairs around Pandas
+
 27 JAn 2015
 =============
 
