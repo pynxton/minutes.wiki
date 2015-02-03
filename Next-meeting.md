@@ -1,7 +1,6 @@
 **When:**  Tuesday 10/Feb/2015 at 12.45
 
-**Where:** Courtyard room
-
+**Where:** A301
 **What:** talks
 
 * seaborn
