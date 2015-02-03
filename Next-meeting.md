@@ -1,13 +1,11 @@
-**When:**  Tuesday 27/Jan/2015 at 12.45
+**When:**  Tuesday 10/Feb/2015 at 12.45
 
 **Where:** Courtyard room
 
-**What:** Pandas library
+**What:** talks
 
-* brief intro
-* selected pyvideo (22 minutes) about Pandas
-* General discussions about usage of Pandas within the group
-
+* seaborn
+* kivy
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
 
