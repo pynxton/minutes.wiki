@@ -1,3 +1,10 @@
+27 JAn 2015
+=============
+
+* Session about Pandas:
+    * Watched this videos http://pyvideo.org/video/2551/a-visual-guide-to-pandas about Pandas data structure and main functions to manipulate dataframes (merge, concat, ...)
+    * General discussions around Pandas
+
 20 Jan 2015
 =============
 
