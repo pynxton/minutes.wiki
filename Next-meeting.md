@@ -1,6 +1,6 @@
-**When:**  Tuesday 10/Feb/2015 at 12.45
+**When:**  Tuesday 17/Feb/2015 at 12.45
 
-**Where:** A301
+**Where:** Hall View (EBI main building; not south building)
 **What:** talks
 
 * 10-15 Overview of plotting libraries
