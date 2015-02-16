@@ -3,8 +3,11 @@
 **Where:** A301
 **What:** talks
 
-* Seaborn
-* Overview of plotting libraries
+* 10-15 Overview of plotting libraries
+* 10-15 mins Talk on Seaborn
+* General discussion 
+   * regarding plotting libraries
+   * Organisation of Pynxton group in the next months
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
 
