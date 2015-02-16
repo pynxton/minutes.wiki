@@ -3,8 +3,8 @@
 **Where:** A301
 **What:** talks
 
-* seaborn
-* kivy
+* Seaborn
+* Overview of plotting libraries
 
 For lightning talks, please use https://github.com/pynxton/lightning-talks . The filename should be:
 
