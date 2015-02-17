@@ -1,3 +1,13 @@
+17 Feb
+=============
+Attendance: 12
+
+* Overview of plotting libraries in Python by Thomas C. 
+* Talk on Seaborn by Marco P.
+See https://github.com/pynxton/lightning-talks/tree/master/2015 for the files:
+*  	2015_feb_cokelaer_vizpython.pdf
+*	2015_feb_marco_galardini.html 
+
 3 Feb 2015
 ===========
 
