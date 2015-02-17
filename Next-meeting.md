@@ -1,7 +1,8 @@
 **When:**  Tuesday 24/Feb/2015 at 12.45
 
 **Where:** Hall View (EBI main building; not south building)
-**What:** talks
+
+**What:** 
 
 * Coding session
 
