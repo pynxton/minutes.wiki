@@ -1,3 +1,31 @@
+24 Feb
+=========
+
+Some tasks
+-------------
+Should use Pandas/matplotlib if possible
+
+* How to read/write:
+   * [ ] BAM files
+   * [ ] SNPs
+   * [ ] CNV
+   * [ ] VCF files 
+* [ ] Visualisation of sequences. Possible extension of pybamview using matplotlib instead of web browser. Could be histograms  
+* Simple (or complex, up to you) Gene Expression Analysis
+* PDB format: how to read it, visualise the protein in 3D
+* How to create phylogenetic tree: creation and display
+* Extract protein (or gene) interactions from a given database (e.g., KEGG) and create a Network
+  (e.g., networkx/igraph). Compute standard metrics (e.b. betweeness) 
+*  Provide a file with standard mapping identifiers ? Focus on either
+    * protein
+    * drug
+    * whatever else ? 
+* Tools to perform permutation/randomisation of flat files of annotations. 
+* How to display DNA sequence in a graph format.
+*
+   
+
+
 17 Feb
 =============
 Attendance: 12
