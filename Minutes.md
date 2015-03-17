@@ -1,3 +1,29 @@
+17 March 2015
+====================
+
+Talks
+------
+* Interesting tools to look at 
+  * http://shop.oreilly.com/product/9780596529321.do
+  * biopython, 
+  * bx-python, fast for sequencing/genome-scale analyses
+  * biocore
+  * gregcaporaso
+  * parklab/refinery-problem
+  * galaxy 
+  * bcbio-nextgen / chapman brad
+  * seandavi: 
+  * etetoolkit.org
+  * cogent
+  * bioservices
+  * qiime
+  * pysces
+  * pysb
+  * escher: metabolic / coursera
+  * GFF3
+  * just type bioinformatics on github -> 100s of projects
+
+
 24 Feb
 =========
 
