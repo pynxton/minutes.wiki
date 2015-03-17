@@ -21,8 +21,10 @@ Talks
   * pysb
   * escher: metabolic / coursera
   * GFF3
+  * flotilla
+  * theano/scikit-learn
   * just type bioinformatics on github -> 100s of projects
-* explanation of this [bioservices notebook](http://nbviewer.ipython.org/github/bioservices/notebooks)/blob/master/biomart/ensembl.ipynb
+* explanation of this [bioservices notebook](http://nbviewer.ipython.org/github/bioservices/notebooks/blob/master/biomart/ensembl.ipynb)
 
 
 24 Feb
